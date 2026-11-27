@@ -1,0 +1,294 @@
+{
+  "format": "manim-formula-editor",
+  "version": 36,
+  "meta": {
+    "name": "q_eq_clean",
+    "target": "ce",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "background": "#000000",
+    "preamble": "",
+    "duration": null
+  },
+  "formulas": [
+    {
+      "id": "f_quad0001",
+      "kind": "math",
+      "name": "eq1",
+      "source": "ax^2+bx+c=0",
+      "packages": [],
+      "tag": {
+        "color": "#58C4DD",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0002",
+      "kind": "math",
+      "name": "eq2",
+      "source": "ax^2+bx=-c",
+      "packages": [],
+      "tag": {
+        "color": "#83C167",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0003",
+      "kind": "math",
+      "name": "eq3",
+      "source": "x^2+\\frac{b}{a}x=-\\frac{c}{a}",
+      "packages": [],
+      "tag": {
+        "color": "#FFFF00",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0004",
+      "kind": "math",
+      "name": "eq4",
+      "source": "x^2+\\frac{b}{a}x+\\left(\\frac{b}{2a}\\right)^2=-\\frac{c}{a}+\\left(\\frac{b}{2a}\\right)^2",
+      "packages": [],
+      "tag": {
+        "color": "#FC6255",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0005",
+      "kind": "math",
+      "name": "eq5",
+      "source": "\\left(x+\\frac{b}{2a}\\right)^2=-\\frac{c}{a}+\\left(\\frac{b}{2a}\\right)^2",
+      "packages": [],
+      "tag": {
+        "color": "#9A72AC",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0006",
+      "kind": "math",
+      "name": "eq6",
+      "source": "\\left(x+\\frac{b}{2a}\\right)^2=-\\frac{c}{a}+\\frac{b^2}{4a^2}",
+      "packages": [],
+      "tag": {
+        "color": "#FF862F",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0007",
+      "kind": "math",
+      "name": "eq7",
+      "source": "\\left(x+\\frac{b}{2a}\\right)^2=\\frac{b^2}{4a^2}-\\frac{c}{a}",
+      "packages": [],
+      "tag": {
+        "color": "#5CD0B3",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0008",
+      "kind": "math",
+      "name": "eq8",
+      "source": "\\left(x+\\frac{b}{2a}\\right)^2=\\frac{b^2}{4a^2}-\\frac{4c}{4a}",
+      "packages": [],
+      "tag": {
+        "color": "#D147BD",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0009",
+      "kind": "math",
+      "name": "eq9",
+      "source": "\\left(x+\\frac{b}{2a}\\right)^2=\\frac{b^2}{4a^2}-\\frac{4ac}{4a^2}",
+      "packages": [],
+      "tag": {
+        "color": "#58C4DD",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0010",
+      "kind": "math",
+      "name": "eq10",
+      "source": "\\left(x+\\frac{b}{2a}\\right)^2=\\frac{b^2-4ac}{4a^2}",
+      "packages": [],
+      "tag": {
+        "color": "#83C167",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0011",
+      "kind": "math",
+      "name": "eq11",
+      "source": "\\sqrt{\\left(x+\\frac{b}{2a}\\right)^2}=\\pm\\sqrt{\\frac{b^2-4ac}{4a^2}}",
+      "packages": [],
+      "tag": {
+        "color": "#FFFF00",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0012",
+      "kind": "math",
+      "name": "eq12",
+      "source": "x+\\frac{b}{2a}=\\pm\\sqrt{\\frac{b^2-4ac}{4a^2}}",
+      "packages": [],
+      "tag": {
+        "color": "#FC6255",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0013",
+      "kind": "math",
+      "name": "eq13",
+      "source": "x=-\\frac{b}{2a}\\pm\\sqrt{\\frac{b^2-4ac}{4a^2}}",
+      "packages": [],
+      "tag": {
+        "color": "#9A72AC",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0014",
+      "kind": "math",
+      "name": "eq14",
+      "source": "x=-\\frac{b}{2a}\\pm\\frac{\\sqrt{b^2-4ac}}{2a}",
+      "packages": [],
+      "tag": {
+        "color": "#FF862F",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    },
+    {
+      "id": "f_quad0015",
+      "kind": "math",
+      "name": "eq15",
+      "source": "x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}",
+      "packages": [],
+      "tag": {
+        "color": "#5CD0B3",
+        "icon": null
+      },
+      "fontSize": 48,
+      "color": "#FFFFFF",
+      "glyphColors": {},
+      "hiddenGlyphs": [],
+      "intro": null,
+      "snapshot": null
+    }
+  ],
+  "tracks": [
+    {
+      "id": "t_track001",
+      "kind": "visual",
+      "name": "Track 2",
+      "hidden": false,
+      "muted": false,
+      "locked": false
+    },
+    {
+      "id": "t_track002",
+      "kind": "visual",
+      "name": "Track 1",
+      "hidden": false,
+      "muted": false,
+      "locked": false
+    }
+  ],
+  "clips": [],
+  "audioAssets": [],
+  "audioClips": [],
+  "relations": [],
+  "colorMatches": []
+}
